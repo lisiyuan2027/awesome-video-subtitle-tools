@@ -36,6 +36,7 @@ A curated list of practical open-source utilities, FFmpeg recipes, browser tools
 - **[Puriora Video Aspect Ratio & Subtitle Crop-Loss Calculator](https://puriora.com/tools/video-aspect-ratio-calculator)** — Compute even-pixel 16:9 / 9:16 / 4:5 dimensions and measure frame area lost when cropping subtitles.
 - **[Puriora Subtitle Style & FFmpeg force_style Previewer](https://puriora.com/tools/subtitle-style-previewer)** — Live 16:9 / 9:16 subtitle typography studio with Netflix/TikTok/YouTube/Anime presets, PNG mockup export, and exact FFmpeg `force_style` command generator.
 - **[Puriora Dual-Language / Bilingual SRT & VTT Subtitle Merger](https://puriora.com/tools/bilingual-subtitle-merger)** — Align and merge two SRT/VTT subtitle tracks into synchronized dual-language subtitles with optional line color tinting.
+- **[Puriora Universal Subtitle Format Converter (ASS/SBV/VTT/SRT/LRC)](https://puriora.com/tools/subtitle-format-converter)** — Auto-detect and convert anime `.ass`/`.ssa`, YouTube `.sbv`, `.vtt`, `.lrc`, and `.srt` subtitles cleanly in browser with override-tag stripping.
 
 ## AI Hardcoded Subtitle & Text Removers
 
