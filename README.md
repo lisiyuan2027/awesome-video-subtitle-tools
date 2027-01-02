@@ -44,6 +44,8 @@ A curated list of practical open-source utilities, FFmpeg recipes, browser tools
 - **[Video-Subtitle-Remover (VSR)](https://github.com/YaoFANGUK/video-subtitle-remover)** — Open-source local Python/PyTorch tool for removing hardcoded video subtitles on local GPUs.
 - **[ProPainter](https://github.com/sczhou/ProPainter)** — Research-grade propagation and transformer-based video inpainting framework.
 
+- **[VidTidy Subtitle Remover](https://vidtidy.cn/tools/subtitle-remover)** — Online AI cleanup for your own/authorized videos: remove burned-in subtitles/watermarks, replace subtitles in 12 languages, HD enhancement (14 tools, API + remote MCP). 50 free credits on signup; subtitle removal 60 credits/min (min 30), failed jobs refunded.
+
 ## Speech-to-Text & Auto Captioning
 
 - **[OpenAI Whisper](https://github.com/openai/whisper)** — Robust multilingual speech recognition and SRT generation.
