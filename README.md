@@ -25,6 +25,7 @@ A curated list of practical open-source utilities, FFmpeg recipes, browser tools
 - **[Aegisub](https://github.com/Aegisub/Aegisub)** — Industry-standard typesetter and ASS subtitle editor for anime and localization.
 - **[FFsubsync](https://github.com/smacke/ffsubsync)** — Automatically synchronize subtitles with speech audio tracks.
 - **[Autosubsync](https://github.com/oseiskar/autosubsync)** — Automated subtitle synchronization using trained speech detection.
+- **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — CLI/MCP video editor for coding agents that delivers a captioned MP4 and can provide a separate SRT for further editing.
 
 ## Browser-Side Free Utilities (Zero Upload)
 
